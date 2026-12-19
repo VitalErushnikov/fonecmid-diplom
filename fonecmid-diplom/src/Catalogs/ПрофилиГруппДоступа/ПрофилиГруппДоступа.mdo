@@ -132,6 +132,34 @@
         <value></value>
       </code>
     </items>
+    <items id="4a0f0ec5-719e-4b87-9674-d5bfe6a37572">
+      <name>Специалист</name>
+      <description>Специалист</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="54a35afa-0fec-4190-9bac-ca37a89c7b7b">
+      <name>Менеджер</name>
+      <description>Менеджер</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="79d138e2-d7aa-448b-9527-610209a50540">
+      <name>БухгалтерИТФирмы</name>
+      <description>Бухгалтер ИТФирмы</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="712f8d58-4e35-490d-92ba-d7eb2dea2dbd">
+      <name>КадровикРасчетчик</name>
+      <description>Кадровик расчетчик</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
   </predefined>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
