@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="52578edb-6165-4894-8d7b-252d9a53aa26">
+  <name>ВКМ_РольМенеджер</name>
+  <synonym>
+    <key>ru</key>
+    <value>РольМенеджер</value>
+  </synonym>
+</mdclass:Role>

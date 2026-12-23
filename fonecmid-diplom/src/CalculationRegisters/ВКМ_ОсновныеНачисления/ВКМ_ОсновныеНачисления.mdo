@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4e495aa9-40a4-4d9e-8e51-ae031e8c593a">
+  <producedTypes>
+    <selectionType typeId="7b83c8fc-2220-47db-8589-d121abf501f6" valueTypeId="7767ef96-dd24-4470-9d75-e23af928a161"/>
+    <listType typeId="98614ce2-0b06-4d39-b700-1e81fbbce180" valueTypeId="6526e3e1-b8a4-42f8-89a8-02a1e93e0ee7"/>
+    <managerType typeId="79b6ad91-0d0d-4142-b3cf-949f56b2afc0" valueTypeId="5f55fe71-946b-49ed-af6e-47f476641087"/>
+    <recordSetType typeId="b0ae46c7-cd75-4297-a80a-4fbe9d2f3552" valueTypeId="9edea188-891c-45d0-bb66-8e2bfdb4853d"/>
+    <recordKeyType typeId="e217e04d-5d2f-469e-9307-63bcf8946c76" valueTypeId="c9bcd7df-395c-4616-8b88-af5f438f1293"/>
+    <recordType typeId="5c030a9a-b9d5-4760-8dd9-d56bdc0a4985" valueTypeId="bbfff115-3af8-4d9f-b6de-31d25d7034d1"/>
+    <recalcsType typeId="88a374b2-d3a1-4ed2-8eee-0f6ea6277356" valueTypeId="c7df90a6-1417-4a95-ab87-2470fc5db180"/>
+  </producedTypes>
+  <name>ВКМ_ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="b78c04b8-a2eb-46f7-b3a2-106783db8038">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="ff1e79ef-29b3-4237-bf7c-e641fc5c92f0">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

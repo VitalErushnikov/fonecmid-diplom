@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="413808db-9d9c-4a99-a116-930b85a817db">
+  <producedTypes>
+    <selectionType typeId="0470cb6d-757d-4caa-83be-2c0eb19a6f34" valueTypeId="5a483380-5715-4219-a23e-a983f2bca0db"/>
+    <listType typeId="63427559-e395-40e1-b8ae-ceb29b187051" valueTypeId="ec802baf-eff8-47e7-8809-4bf907a0adca"/>
+    <managerType typeId="ddeb9172-4851-4bbe-af5f-430744bfa5e0" valueTypeId="532e3caf-4c8c-4dd9-89d6-5d4e0ca46b8f"/>
+    <recordSetType typeId="70d19b49-d6ec-446d-9686-4c3e207b0ef3" valueTypeId="20f1e2a7-32b6-43dc-b9ca-84396ecf17e7"/>
+    <recordKeyType typeId="80e883ca-d337-4104-83c5-5f524f0a5bdc" valueTypeId="e717c4b2-fd3b-4fb6-bae9-e6ad0b2faa14"/>
+    <recordType typeId="c4bd6519-11a0-478c-b14b-2e52c811b316" valueTypeId="99e57201-3080-4132-ba1f-e3e73af55319"/>
+  </producedTypes>
+  <name>ВКМ_ФактическиеОтпускаСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Фактические отпуска сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="9d042810-9ab5-449f-9d1c-f9a2a23703bd">
+    <name>КоличествоДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="a2314793-5bd0-4c73-b92f-ac6b41173d9d">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

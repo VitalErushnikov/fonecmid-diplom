@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34feaf74-718c-4f07-a513-3fa84090040d">
+  <producedTypes>
+    <objectType typeId="7fe71867-821b-477f-8a17-18a7e91ff683" valueTypeId="7c4acb2b-b209-4ff8-bbdf-4fb3d8012d2b"/>
+    <managerType typeId="d6c8d058-add5-45c4-9270-6a5b9e008d23" valueTypeId="2d2bc556-9b7f-43df-9cb1-eb71b2119543"/>
+  </producedTypes>
+  <name>ВКМ_РасчетыССотрудниками</name>
+  <synonym>
+    <key>ru</key>
+    <value>РасчетыССотрудниками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

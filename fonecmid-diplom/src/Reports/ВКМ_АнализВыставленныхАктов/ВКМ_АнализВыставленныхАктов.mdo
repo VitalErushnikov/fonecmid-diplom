@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fa7d86bd-6f92-4aed-af4b-06608dd5a99a">
+  <producedTypes>
+    <objectType typeId="e208775e-d3a0-43e7-8353-f8bbe9053630" valueTypeId="32109870-ecaa-4fe3-a649-cad12bb1ec7f"/>
+    <managerType typeId="6378ecd4-46bb-48f3-847b-10df17b45deb" valueTypeId="736564fd-026f-4805-a4fc-3c8b80b53322"/>
+  </producedTypes>
+  <name>ВКМ_АнализВыставленныхАктов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ Выставленных Актов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

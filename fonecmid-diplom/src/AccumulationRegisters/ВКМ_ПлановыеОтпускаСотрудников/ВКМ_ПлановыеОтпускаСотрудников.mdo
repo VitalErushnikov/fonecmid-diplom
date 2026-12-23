@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d35e9493-9616-4ce2-81f6-79742690b806">
+  <producedTypes>
+    <selectionType typeId="459b9b49-e217-4753-bc7d-2bfeff7ed228" valueTypeId="5f90e7d3-7713-430c-8e6d-801a02313ae0"/>
+    <listType typeId="bbaeade3-e6a2-4e81-b315-a62bd0a73b85" valueTypeId="6d70b1ca-e018-47e3-9ac9-3a96734e03e1"/>
+    <managerType typeId="d82e520a-d097-4176-834e-b44c08b9edf9" valueTypeId="ab58f698-9b4f-449b-8078-6ee47ac8a14b"/>
+    <recordSetType typeId="ddaa337f-a06a-4543-af9a-63282caccef7" valueTypeId="a70e0f6f-dbb1-4a78-92ee-e2bb8ba17c0f"/>
+    <recordKeyType typeId="6d7ca7b9-2f11-4123-91f8-af6d1dada46d" valueTypeId="b76d94fe-f8f5-4b5b-933d-4d52f8ba8c65"/>
+    <recordType typeId="935fd2e6-494e-46f7-94c9-7eef5e5b29d6" valueTypeId="ed60c7ce-4378-4d8e-8230-3367b9a44792"/>
+  </producedTypes>
+  <name>ВКМ_ПлановыеОтпускаСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Плановые отпуска сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="85d1424a-c6b3-44a7-a63c-f2c09c6e5adb">
+    <name>КоличествоДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="35d9c56d-0184-4126-910e-74cebb750b81">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

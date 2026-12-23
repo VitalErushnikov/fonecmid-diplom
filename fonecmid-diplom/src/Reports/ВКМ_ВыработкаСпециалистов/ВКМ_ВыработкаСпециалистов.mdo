@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7a23cb18-ef06-43af-92d3-8c24b6d6fa65">
+  <producedTypes>
+    <objectType typeId="c55e1eb6-0071-49cb-8c86-5bb97feafa25" valueTypeId="1396a463-b406-4ed2-b5cc-d6d90237588b"/>
+    <managerType typeId="5e1c7def-6ad5-4684-bd77-98175bb66fe1" valueTypeId="36dcf399-87e6-484d-a68a-eb2ebe2756dc"/>
+  </producedTypes>
+  <name>ВКМ_ВыработкаСпециалистов</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВыработкаСпециалистов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

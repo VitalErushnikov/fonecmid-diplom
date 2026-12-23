@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a880e5c5-2be0-45cf-bc86-399a2f626d6e">
+  <producedTypes>
+    <objectType typeId="20cda364-8653-47ed-b1e9-a3cc733eb8ba" valueTypeId="4c9f2b99-1d4b-48c0-9f3b-8e476a0a44ad"/>
+    <managerType typeId="3e734b55-fdac-49d4-befd-f71e1306f4a4" valueTypeId="2fb516ec-069a-4dd9-be91-a271bc758ffb"/>
+  </producedTypes>
+  <name>ВКМ_РасходЗапланированныхОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расход запланированных отпусков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

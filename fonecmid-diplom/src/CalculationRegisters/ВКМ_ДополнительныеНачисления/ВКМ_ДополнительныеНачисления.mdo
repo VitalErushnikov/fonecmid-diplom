@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="954da3ee-6e94-436d-96b0-952ea3eac9a4">
+  <producedTypes>
+    <selectionType typeId="81e149b0-f715-4250-9d90-924ebd297f8a" valueTypeId="aa6a52b3-c0d3-4644-8a1a-ef6646b6eb91"/>
+    <listType typeId="3540a259-b139-41af-b2e8-3ea7a392e66c" valueTypeId="fd9c61fb-04fd-43ed-bd4f-c99191c2705d"/>
+    <managerType typeId="fa275e38-007d-4d66-adc9-e987a5d510ed" valueTypeId="6021acb3-6915-4d48-bad8-0425fe16fe63"/>
+    <recordSetType typeId="4efa9b8f-70d7-420e-9331-cbacec9ab7fa" valueTypeId="dc41786b-feed-4066-b86d-9964babc392f"/>
+    <recordKeyType typeId="82fe5e08-ba71-43a3-bfd2-5d0189cb27f3" valueTypeId="ede3a008-5a69-463b-a428-4734259c32ae"/>
+    <recordType typeId="f16c0304-ba14-4b56-b302-615f3f824834" valueTypeId="4d832c29-022d-4b08-aa5a-800a4df64548"/>
+    <recalcsType typeId="eae2a71f-1a60-4dd7-a4a5-9b8b32321117" valueTypeId="f67aaf5d-690a-40be-b00b-60d0e2ecf43c"/>
+  </producedTypes>
+  <name>ВКМ_ДополнительныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="0989abc6-38cb-4280-b846-1043657531db">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="40e9acc3-46e4-4c76-813d-90f888e4db01">
+    <name>КоличествоДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="cdcdac7d-e46e-4ec3-9528-bc1adb300195">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>
